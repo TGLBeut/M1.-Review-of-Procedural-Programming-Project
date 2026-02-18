@@ -1,7 +1,7 @@
 // M1. Review of Procedural Programming Project.cpp
 // Programmer: Sean Greene
 // 2/17/2026
-// 
+// Project: Rock, Paper, Scissors Tournament
 // Requiremenets: This project requires you to write a fully procedural C++ program (no classes or structs) that allows a human player to play multiple rounds of Rock, Paper, Scissors against the computer until the user chooses to quit. The program must use modular functions, validate user input, generate the computer’s choice using the <random> library, apply correct game rules, and track scores across rounds including draws. When the user quits, the program must display the final scores and announce the tournament winner or declare a draw, and the submission must include proper documentation, planning, testing, and a GitHub repository with organized commits.
 
 #include <iostream>
